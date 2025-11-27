@@ -1,0 +1,43 @@
+/* estilonaval.css */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f4f4f4; color: #222; }
+
+/* Barra */
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f2937;
+  padding: 10px 16px;
+  color: #fff;
+}
+.navbar-logo { height: 40px; }
+
+/* Menu horizontal */
+.navbar {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+.navbar li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 10px;
+}
+.navbar li a:hover { background: rgba(255,255,255,0.08); border-radius: 6px; }
+
+/* Botón hamburguesa (móvil) */
+.checkbtn {
+  display: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .navbar { position: absolute; top: 64px; right: 0; background: #1f2937; flex-direction: column; width: 200px; display: none; padding: 10px; }
+  #check:checked ~ .barra .navbar { display: flex; }
+  .checkbtn { display: block; }
+}

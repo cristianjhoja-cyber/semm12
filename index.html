@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mi sitio - Navegación</title>
+
+  <!-- Rutas relativas: index.html está en /paginas por eso usamos ../CSS -->
+  <link rel="stylesheet" href="../CSS/content.css">
+  <link rel="stylesheet" href="../CSS/estilonaval.css">
+
+  <!-- Font Awesome (opcional para el icono del menú) -->
+  <script defer src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACION -->
+  <input type="checkbox" id="check" />
+  <label for="check" class="checkbtn">
+    <i class="fas fa-bars"></i>
+  </label>
+
+  <nav class="barra">
+    <a href="#" class="enlace">
+      <img src="/semana 11 HIPERVINCULOS_CSS_HTML/IMAGENES/images (1).jpg" class="navbar-logo" alt="Logo">
+    </a>
+
+    <ul class="navbar">
+      <li><a href="javascript:void(0);" onclick="cargarPagina('inicio.html')">INICIO</a></li>
+      <li><a href="javascript:void(0);" onclick="cargarPagina('nosotros.html')">NOSOTROS</a></li>
+      <li><a href="javascript:void(0);" onclick="cargarPagina('contactos.html')">CONTACTOS</a></li>
+      <li><a href="javascript:void(0);" onclick="cargarPagina('servicios.html')">SERVICIOS</a></li>
+      <li><a href="javascript:void(0);" onclick="cargarPagina('productos.html')">PRODUCTOS</a></li>
+    </ul>
+  </nav>
+
+  <div class="contenido" id="contenido">
+    <!-- Contenido cargado dinámicamente -->
+    <h2>Bienvenido</h2>
+    <p>Haz clic en el menú para cargar cada página.</p>
+  </div>
+
+  <footer>
+    <p>Espacio para redes sociales y enlaces.</p>
+  </footer>
+
+  <script src="../js/java.js"></script>
+</body>
+</html>
